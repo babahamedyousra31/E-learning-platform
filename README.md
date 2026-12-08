@@ -32,18 +32,15 @@ Tools: Git, npm
 
 <img width="947" height="419" alt="e-learn home" src="https://github.com/user-attachments/assets/4adfd186-6c84-48a0-bad7-9a695c4a2cb1" />
 
-/n
-/n
+<br>
 
 <img width="959" height="434" alt="sigg" src="https://github.com/user-attachments/assets/29fffe43-d9aa-457f-813b-9d7a65a74504" />
 
-/n
-/n
+<br>
 
 <img width="955" height="440" alt="discour" src="https://github.com/user-attachments/assets/972df5da-eb6c-45fb-ae4b-c54b8077f7ec" />
 
-/n
-/n
+<br>
 
 <img width="956" height="439" alt="couurs" src="https://github.com/user-attachments/assets/e29ead71-5c42-4b81-88c3-26d742d78598" />
 
