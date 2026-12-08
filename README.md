@@ -32,6 +32,9 @@ Tools: Git, npm
 
 ## 📸 Screenshots
 
+<img width="947" height="419" alt="e-learn home" src="https://github.com/user-attachments/assets/4adfd186-6c84-48a0-bad7-9a695c4a2cb1" />
+
+
 <table>
   <tr>
     <td align="center">
