@@ -1,7 +1,3 @@
-<img width="947" height="419" alt="e-learn home" src="https://github.com/user-attachments/assets/4adfd186-6c84-48a0-bad7-9a695c4a2cb1" />
-<img width="956" height="439" alt="couurs" src="https://github.com/user-attachments/assets/e29ead71-5c42-4b81-88c3-26d742d78598" />
-<img width="955" height="440" alt="discour" src="https://github.com/user-attachments/assets/972df5da-eb6c-45fb-ae4b-c54b8077f7ec" />
-
 **🎓 E-Learning Platform**
 
 An e-learning web application built with React JS that brings students and instructors together in one place. Students can browse courses, follow lessons and track their progress, while instructors can create, organize and manage their course content through a dedicated space.
@@ -34,6 +30,11 @@ Clean, easy-to-use interface
 Frontend: React JS, React Router, CSS
 Tools: Git, npm
 
+<img width="947" height="419" alt="e-learn home" src="https://github.com/user-attachments/assets/4adfd186-6c84-48a0-bad7-9a695c4a2cb1" />
+
+<img width="956" height="439" alt="couurs" src="https://github.com/user-attachments/assets/e29ead71-5c42-4b81-88c3-26d742d78598" />
+
+<img width="955" height="440" alt="discour" src="https://github.com/user-attachments/assets/972df5da-eb6c-45fb-ae4b-c54b8077f7ec" />
 
 
 
