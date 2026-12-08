@@ -29,3 +29,11 @@ Clean, easy-to-use interface
 
 Frontend: React JS, React Router, CSS
 Tools: Git, npm
+
+
+
+
+
+
+
+
