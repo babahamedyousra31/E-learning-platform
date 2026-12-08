@@ -30,19 +30,30 @@ Clean, easy-to-use interface
 Frontend: React JS, React Router, CSS
 Tools: Git, npm
 
-<img width="947" height="419" alt="e-learn home" src="https://github.com/user-attachments/assets/4adfd186-6c84-48a0-bad7-9a695c4a2cb1" />
+## 📸 Screenshots
 
-<br>
-
-<img width="959" height="434" alt="sigg" src="https://github.com/user-attachments/assets/29fffe43-d9aa-457f-813b-9d7a65a74504" />
-
-<br>
-
-<img width="955" height="440" alt="discour" src="https://github.com/user-attachments/assets/972df5da-eb6c-45fb-ae4b-c54b8077f7ec" />
-
-<br>
-
-<img width="956" height="439" alt="couurs" src="https://github.com/user-attachments/assets/e29ead71-5c42-4b81-88c3-26d742d78598" />
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/4adfd186-6c84-48a0-bad7-9a695c4a2cb1" width="400" alt="Home page"><br>
+      <sub><b>Home</b></sub>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/29fffe43-d9aa-457f-813b-9d7a65a74504" width="400" alt="Sign up"><br>
+      <sub><b>Sign up</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/e29ead71-5c42-4b81-88c3-26d742d78598" width="400" alt="Courses"><br>
+      <sub><b>Courses</b></sub>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/972df5da-eb6c-45fb-ae4b-c54b8077f7ec" width="400" alt="Discussion"><br>
+      <sub><b>Discussion</b></sub>
+    </td>
+  </tr>
+</table>
 
 
 
