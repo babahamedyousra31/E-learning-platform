@@ -19,10 +19,12 @@ Dedicated instructor space
 
 
 **General**
+
 Responsive design for mobile and desktop
 Clean, easy-to-use interface
 
 
 **🛠️ Tech stack**
+
 Frontend: React JS, React Router, CSS
 Tools: Git, npm
