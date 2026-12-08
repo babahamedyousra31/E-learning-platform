@@ -41,7 +41,8 @@ Tools: Git, npm
 
 
 
-<img width="274" height="377" alt="sigg" src="https://github.com/user-attachments/assets/ec4b003f-b1b1-44ab-a6c5-80a08372824e" />
+<img width="959" height="434" alt="sigg" src="https://github.com/user-attachments/assets/29fffe43-d9aa-457f-813b-9d7a65a74504" />
+
 
 
 
